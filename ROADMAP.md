@@ -5,8 +5,10 @@ Goal: a local-first, structured personal stationery design and generation tool. 
 | Version | Focus | Scope |
 |---|---|---|
 | 7.1 | Intelligent composition | Layout rows, canvas insertion/reordering, column resizing, physical measurements, flexible writing areas, zoom |
-| 7.2 | Document architecture | Separate document model, editing commands, layout, generation, rendering, storage and export incrementally |
-| 7.3 | Reusable design | Saved elements and sections, linked pages, instance overrides, style inheritance |
+| 7.1.1 | Editing and saving (implemented) | Change element type, swap within list, appearance clipboard, named exports, clear autosave and backup terminology |
+| 7.1.2 | Print export fixes (implemented) | Print-only output, print guide, updated gym starter |
+| 7.2 | Document architecture and storage | Separate document model, commands, layout, generation, rendering and export; portable .booklet files, direct local file access where supported, recovery snapshots, version history, non-destructive library import |
+| 7.3 | Reusable design | Replace element from library, saved elements and sections, linked pages, instance overrides, style inheritance |
 | 8.0 | Dynamic notebooks | Dates, calendars, variables, repeat rules and notebook recipes |
 | 8.1 | Paper laboratory | Dimensionally accurate ruled, dot, graph, knitting, isometric and music paper |
 | 8.2 | Creative expression | Cover composer, typography, image cropping, borders and style gallery |

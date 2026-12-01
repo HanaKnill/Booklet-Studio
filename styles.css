@@ -21,3 +21,18 @@
 .page .pairlayout{position:relative}
 @media screen{.editablePage .canvasGrip,.editablePage .canvasPlus{position:absolute;z-index:3;opacity:0;background:#fff;border:1px solid #91a693;border-radius:4px;color:#345c40;font-size:12px;line-height:16px;padding:0 4px;cursor:grab;top:0;left:-16px}.editablePage .canvasPlus{left:auto;right:0;top:-8px;cursor:pointer}.editablePage .canvasBlock:hover>.canvasAffordance,.editablePage .canvasBlock.chosen>.canvasAffordance,.editablePage .canvasAffordance:focus{opacity:1}.editablePage .canvasDrop{outline:2px dashed #345c40!important}.editablePage .rowDivider{position:absolute;top:0;bottom:0;width:10px;transform:translateX(-50%);cursor:col-resize;touch-action:none;z-index:2;border-left:2px solid #63876c;opacity:0}.editablePage .canvasBlock:hover .rowDivider,.editablePage .canvasBlock.chosen .rowDivider{opacity:1}.canvasMode .previewpages{align-items:flex-start}.editablePage .content{overflow:visible!important}}
 @media print{.canvasAffordance,.rowDivider{display:none!important}}
+
+/* 7.1.1 contextual actions */
+.elementActions{border:1px solid #d6dfd3;border-radius:6px;padding:8px;margin:8px 0;background:#f7f9f6}.elementActions summary{cursor:pointer;font-weight:600}.elementActions[open] summary{margin-bottom:8px}.elementActions label{display:block;margin-top:8px}.elementActions select{display:block;width:100%;margin:4px 0}.elementActions .row{flex-wrap:wrap;margin-top:8px}.elementActions>button{margin-bottom:4px}.elementActions button:disabled{opacity:.5;cursor:default}
+
+/* 7.1.2: print only the top-level output, even when Preview uses !important. */
+@media print {
+ html,body { margin:0!important; padding:0!important; width:auto!important; height:auto!important; min-height:0!important; overflow:visible!important; background:white!important; }
+ body > :not(#printout) { display:none!important; }
+ body > #printout { display:block!important; margin:0!important; padding:0!important; width:auto!important; height:auto!important; min-height:0!important; overflow:visible!important; }
+ #printout > .sheet, #printout > .page { margin:0!important; box-shadow:none!important; break-inside:avoid!important; page-break-inside:avoid!important; break-after:page!important; page-break-after:always!important; overflow:hidden!important; }
+ #printout > :last-child { break-after:auto!important; page-break-after:auto!important; }
+ #printout > .sheet { width:var(--sw)!important; height:var(--sh)!important; }
+ #printout .page { width:var(--pw)!important; height:var(--ph)!important; box-shadow:none!important; }
+}
+.printGuide {max-width:min(520px,90vw)} .printGuide li {margin:.5em 0}

@@ -1,6 +1,6 @@
 # Booklet Studio
 
-Local-first notebook designer. Version 7.1.0 — development release.
+Local-first notebook designer. Version 7.1.2 — development release.
 
 ## Run
 Open `index.html` in Chrome, or open the folder in VS Code and use Live Server. No build step or dependencies. Keep all three source files together.
@@ -46,3 +46,11 @@ Run with Live Server. Export your library before replacing application files.
 - Canvas zoom changes the editing view only. The existing print imposition engine is unchanged.
 - Project schema and storage keys remain compatible with v7.0 for loading older notebooks. New three-column rows and flexible sizing require 7.1; do not downgrade an edited project without a backup.
 - JavaScript syntax validated; browser interactions and physical output not verified. Export your library before upgrading.
+
+## 7.1.1 — Editing and saving
+Select an element, expand **Element actions** in its inspector, choose a new type and click **Change type**. The position and compatible appearance are preserved; content and dimensions transfer only where meaningful. A confirmation protects potentially destructive conversions. Undo restores the previous element during the session. Column elements use the same menu inside the row inspector. Swap works within the current list; appearance can be copied and pasted between elements or reset to global defaults.
+
+Edits autosave to the current browser and address. **Export editable notebook** downloads a named JSON copy; **Import notebook** creates a new notebook from a copy. **Back up entire library** saves all notebooks, page templates and styles. Restoring a library replaces the existing library after confirmation. **Print / PDF** is for finished output, not editable data. The storage key and project schema remain unchanged. Direct disk saving and recovery snapshots are planned, not implemented.
+
+## 7.1.2
+Print / PDF now isolates print output and displays a print guide. New fitness notebooks use the four-week gym log starter reconstructed from the supplied PDF. Existing notebooks are not overwritten.

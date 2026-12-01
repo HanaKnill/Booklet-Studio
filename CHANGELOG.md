@@ -1,3 +1,16 @@
+## 7.1.2 — Print export and gym starter
+- Isolate print output from preview UI, including Preview-only mode.
+- Show expected PDF count and paper/duplex instructions.
+- Update fitness starter to four weeks, new exercises, movement quality guide and assessment. Existing saved notebooks unchanged.
+
+# Version 7.1.1 — Editing and saving
+
+- Contextual element type conversion with undo, compatible content and appearance transfer.
+- Swap positions within the same list; copy, paste and reset appearance.
+- Named editable exports and clearer import, backup and autosave terminology.
+- Existing storage keys, schema and printing engine retained.
+- Direct file saving, library merge and recovery history deferred.
+
 # Changelog
 
 ## Unreleased

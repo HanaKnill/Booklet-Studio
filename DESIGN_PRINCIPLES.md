@@ -12,3 +12,5 @@
 - Simplicity: favor composable general-purpose elements over a growing catalogue of specialized controls.
 
 For new features ask whether they remove steps, are discoverable, provide immediate feedback, can be reversed, generalize across notebooks, and produce predictable physical output.
+
+- **Confident saving:** Users should never need to understand the storage implementation to save their work confidently. Clearly distinguish browser autosave, editable exports, backups and print output.
