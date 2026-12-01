@@ -20,3 +20,20 @@ Run `node --check app.js` if Node is installed. See `TESTING.md` for manual regr
 
 ## Visual editing (6.1)
 Edit table cells directly; add/remove rows and columns. Drag the handle to reorder blocks within their current list, or use arrows. Copy duplicates a block. Open Appearance for per-block overrides. Side-by-side blocks support independent content in each column. Existing project files load without migration; new block features require 6.1 or later. Back up your library before updating.
+
+## 6.2
+- Project-scoped undo/redo (60 checkpoints, consecutive typing coalesced).
+- Local save success/failure indicator; existing saved library remains recovery source.
+- Visual insertion library and linked-page count.
+- One new block per side-by-side column; legacy multi-block columns remain intact.
+- History is session-only; project/library exports remain the durable backup.
+- Global style defaults retained. No formal browser regression testing.
+Run with Live Server. Export your library before replacing application files.
+
+## 7.0
+- Canvas-centered design workspace, click an element to select and show contextual inspector.
+- Double-click text and table cells to edit on the page; Enter (or Cmd/Ctrl+Enter for multiline) or blur saves, Escape cancels.
+- Contextual move, copy, delete and insert controls; existing element-specific inspector retained.
+- Existing project format and print rendering retained.
+- Prototype: visual resize handles, true inline rich text and direct nested element selection are future work. No formal browser regression testing.
+Run with Live Server. Export your library before replacing application files.
