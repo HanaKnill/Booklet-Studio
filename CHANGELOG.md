@@ -27,3 +27,10 @@
 - Contextual move, copy, delete and insert controls; existing element-specific inspector retained.
 - Existing project format and print rendering retained.
 - Prototype: visual resize handles, true inline rich text and direct nested element selection are future work. No formal browser regression testing.
+
+## 7.1.0 — Intelligent composition
+- Added three-column rows alongside existing two-column and full-width elements.
+- Added visual insertion, canvas reorder handles, draggable column dividers, and zoom.
+- Added physical unit controls and flexible ruled/grid/dot-grid heights.
+- Preserved existing column data, project storage, undo system and imposition algorithm.
+- Added roadmap, design principles and research notes. Browser verification deferred.

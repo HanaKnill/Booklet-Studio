@@ -1,6 +1,6 @@
 # Booklet Studio
 
-Local-first notebook designer. Version 6.0.0 — development release.
+Local-first notebook designer. Version 7.1.0 — development release.
 
 ## Run
 Open `index.html` in Chrome, or open the folder in VS Code and use Live Server. No build step or dependencies. Keep all three source files together.
@@ -37,3 +37,12 @@ Run with Live Server. Export your library before replacing application files.
 - Existing project format and print rendering retained.
 - Prototype: visual resize handles, true inline rich text and direct nested element selection are future work. No formal browser regression testing.
 Run with Live Server. Export your library before replacing application files.
+
+## 7.1 — Intelligent composition
+- Insert ordinary elements as full-width rows, or choose Two-column row / Three-column row. New slots accept one element each; existing multiple-element columns are retained.
+- Hover or select a canvas element to reveal its drag handle and insertion button. Drop the handle onto another element to reorder; arrow controls remain available.
+- Drag column dividers to resize adjacent slots. Numeric width controls remain in the inspector.
+- Open Physical dimensions for ruled, grid, dot-grid, image and spacer elements. Enter millimetres or inches; the original pixel controls remain for compatibility. Enable Fill remaining page space on top-level ruled/grid/dot elements. Multiple flexible elements share the remaining height.
+- Canvas zoom changes the editing view only. The existing print imposition engine is unchanged.
+- Project schema and storage keys remain compatible with v7.0 for loading older notebooks. New three-column rows and flexible sizing require 7.1; do not downgrade an edited project without a backup.
+- JavaScript syntax validated; browser interactions and physical output not verified. Export your library before upgrading.
