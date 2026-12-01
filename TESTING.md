@@ -38,3 +38,10 @@ This checklist is not a record of passed tests.
 - Open Preview, then My notebooks: no notebook preview should be visible.
 - Repeat from Design and Organize. Reopen a notebook and verify navigation.
 - Verify print output remains six Letter pages for the default gym log.
+
+## 7.2 quick local checks
+- Back up the existing library before replacing the files.
+- Save a notebook as .booklet, edit it, then Save again. Open the saved file and inspect the changes. In browsers without native file access, expect a fresh download instead.
+- Create a snapshot in History, edit the notebook, open the snapshot as a copy.
+- Merge a library backup; existing notebooks must remain present.
+- Print a gym log and check the six Letter PDF sides.

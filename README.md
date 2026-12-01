@@ -57,3 +57,14 @@ Print / PDF now isolates print output and displays a print guide. New fitness no
 
 ## 7.1.3
 Fix workspace visibility when returning from Preview or Design to My notebooks. Print isolation and saved project format unchanged.
+
+## Version 7.2.0 — Notebook files and recovery
+
+- Browser autosave retains the existing library storage key and document schema.
+- Save notebook writes a versioned JSON `.booklet` file. On supported browsers, select a destination once and use Save to update it during the same session. Save as selects a different destination. On unsupported browsers, both download a new editable file. Cmd/Ctrl+S saves; Shift+Cmd/Ctrl+S saves as.
+- Open notebook accepts `.booklet` and legacy `.json` files. Opening imports an independent library copy; a supported file picker links that copy to the selected file for this session only. Reopen the file to reconnect after restarting. Browser edits do not automatically write to disk.
+- History retains up to eight recent snapshots per notebook, subject to a shared 600,000-character storage budget. Automatic snapshots capture the prior state when editing, at most once per minute; manually create a snapshot at any time. Open copy restores into a separate notebook. Recovery history is browser-local and not included in library exports.
+- Merge library backup preserves current notebooks, templates and styles, skips exact name/content duplicates, and renames conflicting imports. Back up your library before upgrading. Keep personal notebook files outside Git.
+- `document.js` handles page expansion and physical dimensions; `storage.js` handles portable serialization, merge and recovery. The existing renderer and print engine stay in `app.js`.
+
+Validation: syntax checks and Node assertions for generation, portable format, legacy imports, non-destructive merging and snapshots passed. Chromium navigation was blocked by the environment; native file permissions, interactive saving, and printing remain unverified in this release.

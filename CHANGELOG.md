@@ -1,3 +1,11 @@
+## 7.2.0 — Document architecture and storage
+
+- Add portable .booklet files, explicit Save and Save as, and legacy JSON imports.
+- Add bounded local recovery history and restore as a copy.
+- Merge library backups without replacing existing content.
+- Extract document generation and storage helpers; preserve existing rendering and imposition.
+- Native file links are session-only; unsupported browsers download copies.
+
 ## 7.1.3 — Workspace visibility
 - Clear Preview and canvas layout modes on returning to My notebooks.
 - Prevent layout styles from overriding hidden workspaces on screen.
