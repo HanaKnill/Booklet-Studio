@@ -1,3 +1,8 @@
+## 7.1.3 — Workspace visibility
+- Clear Preview and canvas layout modes on returning to My notebooks.
+- Prevent layout styles from overriding hidden workspaces on screen.
+- Preserve the 7.1.2 print engine and gym starter.
+
 ## 7.1.2 — Print export and gym starter
 - Isolate print output from preview UI, including Preview-only mode.
 - Show expected PDF count and paper/duplex instructions.

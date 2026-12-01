@@ -33,3 +33,8 @@ This checklist is not a record of passed tests.
 ## Print regression (7.1.2)
 - Open Preview / Print sheets, print to PDF; confirm six Letter pages for the four-week gym starter, no UI or duplicate pages. Repeat from Design and Organize.
 - Check half-sheet orientation and individual-page output.
+
+## Workspace navigation (7.1.3)
+- Open Preview, then My notebooks: no notebook preview should be visible.
+- Repeat from Design and Organize. Reopen a notebook and verify navigation.
+- Verify print output remains six Letter pages for the default gym log.

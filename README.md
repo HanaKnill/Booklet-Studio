@@ -1,6 +1,6 @@
 # Booklet Studio
 
-Local-first notebook designer. Version 7.1.2 — development release.
+Local-first notebook designer. Version 7.1.3 — development release.
 
 ## Run
 Open `index.html` in Chrome, or open the folder in VS Code and use Live Server. No build step or dependencies. Keep all three source files together.
@@ -54,3 +54,6 @@ Edits autosave to the current browser and address. **Export editable notebook** 
 
 ## 7.1.2
 Print / PDF now isolates print output and displays a print guide. New fitness notebooks use the four-week gym log starter reconstructed from the supplied PDF. Existing notebooks are not overwritten.
+
+## 7.1.3
+Fix workspace visibility when returning from Preview or Design to My notebooks. Print isolation and saved project format unchanged.
